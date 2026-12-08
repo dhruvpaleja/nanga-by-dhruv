@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Tokens from nanga.jp (8 Dec 2026): black header and footer on white, Roboto + Noto Sans JP, ink #222222,
+   NANGA red #b32e36, steel #74888d, the fog blue of the FW hero film, and the dark grey of The Anatomy of Warmth lab set. */
+@theme {
+  --color-ink: #222222;
+  --color-coal: #1a1d1c;
+  --color-steel: #74888d;
+  --color-fog: #8ea3b8;
+  --color-mist: #e9edf0;
+  --color-rule: #dcdfe1;
+  --color-red: #b32e36;
+  --font-sans: "Roboto", "Noto Sans JP", "Helvetica Neue", Arial, sans-serif;
+  --font-cond: "Roboto Condensed", "Roboto", sans-serif;
+  --font-jp: "Noto Sans JP", sans-serif;
+}
+html { background: #fff; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: var(--font-sans); color: var(--color-ink); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+@layer base { h1, h2, h3 { text-wrap: balance; } p { text-wrap: pretty; } }
+::selection { background: #b32e36; color: #fff; }
+:focus-visible { outline: 2px solid #b32e36; outline-offset: 3px; }
+.cond { font-family: var(--font-cond); }
+.jp { font-family: var(--font-jp); }
+input[type=range].temp { -webkit-appearance: none; appearance: none; background: transparent; width: 100%; height: 44px; cursor: pointer; }
+input[type=range].temp::-webkit-slider-runnable-track { height: 4px; background: linear-gradient(90deg, #1f3550, #8ea3b8 60%, #e9b38a); }
+input[type=range].temp::-moz-range-track { height: 4px; background: linear-gradient(90deg, #1f3550, #8ea3b8 60%, #e9b38a); }
+input[type=range].temp::-webkit-slider-thumb { -webkit-appearance: none; width: 26px; height: 26px; border-radius: 50%; background: #b32e36; border: 3px solid #fff; box-shadow: 0 0 0 1px #b32e36; margin-top: -11px; }
+input[type=range].temp::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: #b32e36; border: 3px solid #fff; box-shadow: 0 0 0 1px #b32e36; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
