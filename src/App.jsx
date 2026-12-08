@@ -6,10 +6,10 @@ const BASE = import.meta.env.BASE_URL;
 const STORE = "https://store.nanga.jp/products/";
 const FILM = "https://www.youtube.com/watch?v=o5SkYybLLPg";
 
-/* Aurora Tex Light, as listed on store.nanga.jp (8 Dec 2026): comfort and limit temperatures, total weight, price incl. tax. */
+/* Aurora Tex Light, as listed on store.nanga.jp (8 Dec 2026): comfort and limit temperatures, total weight, lowest price incl. tax. */
 const BAGS = [
   { n: "380DX", c: 3, l: -3, w: 760, p: 49500 },
-  { n: "480DX", c: 3, l: -8, w: 870, p: 55000 },
+  { n: "480DX", c: 0, l: -8, w: 870, p: 55000 },
   { n: "630DX", c: -6, l: -13, w: 1190, p: 67100 },
   { n: "780DX", c: -10, l: -18, w: 1310, p: 73700 },
   { n: "900DX", c: -14, l: -23, w: 1430, p: 80300 },
@@ -139,7 +139,7 @@ function Finder() {
                     <div><dt className="text-[13px] text-steel">Comfort</dt><dd className="font-medium tabular-nums">{deg(main.c)}</dd></div>
                     <div><dt className="text-[13px] text-steel">Limit</dt><dd className="font-medium tabular-nums">{deg(main.l)}</dd></div>
                     <div><dt className="text-[13px] text-steel">Weight</dt><dd className="font-medium tabular-nums">{main.w.toLocaleString("en-US")} g</dd></div>
-                    <div><dt className="text-[13px] text-steel">Price</dt><dd className="font-medium tabular-nums">{yen(main.p)}</dd></div>
+                    <div><dt className="text-[13px] text-steel">Price from</dt><dd className="font-medium tabular-nums">{yen(main.p)}</dd></div>
                   </dl>
                   {warm && comfy && (
                     <p className="mt-6 pt-5 border-t border-rule text-[15px] leading-[1.6]">
